@@ -1,18 +1,26 @@
-import pygame 
+import pygame
 
 pygame.init()
 
-# Fenster
-RESOLUTION =(1024, 768)
-pygame.display.set_mode(RESOLUTION)
+RESOLUTION = (1024,768)  # Breite, Hoehe in Pixel
 
-# Game loop
-while True:
+fenster = pygame.display.set_mode(RESOLUTION)   
 
-    # Event handler
-    for event in pygame.event.get()
-        if event.type == pygame.QUIT:
+
+#Game loop
+while True: 
+    
+    # 1. Ereignisse: Wurde das Fenster geschlossen?
+    for ereignis in pygame.event.get():
+        if ereignis.type == pygame.QUIT:
             exit()
+        
+        #Rendern
+        fenster.fill("green")
+        pygame.display.flip()
+        
+
+
 
     
        
